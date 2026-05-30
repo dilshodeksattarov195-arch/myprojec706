@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configcave",
+        "uuid": 1661924,
+        "checksum": "3uws9r"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
